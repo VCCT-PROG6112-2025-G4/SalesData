@@ -1,0 +1,13 @@
+[pack]
+	buildbitmaps = false
+[core]
+	symlinks = false
+	repositoryformatversion = 0
+	filemode = false
+	logallrefupdates = true
+	bare = false
+[lfs]
+	repositoryformatversion = 0
+[remote "origin"]
+	url = https://github.com/VCCT-PROG6112-2025-G4/SalesData.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
